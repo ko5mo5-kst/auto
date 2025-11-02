@@ -1,0 +1,179 @@
+.admin-panel {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-bottom: 80px;
+}
+
+.admin-header {
+  margin-bottom: 24px;
+}
+
+.admin-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--tg-theme-text-color, #000000);
+  margin-top: 12px;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.admin-tabs button {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--tg-theme-hint-color, #999999);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.admin-tabs button.tab-active {
+  color: var(--tg-theme-link-color, var(--primary-blue));
+  border-bottom-color: var(--tg-theme-link-color, var(--primary-blue));
+}
+
+.admin-apartments {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-apartment-card {
+  background: var(--tg-theme-bg-color, #ffffff);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.apartment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.apartment-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.apartment-description {
+  color: var(--tg-theme-hint-color, #666666);
+  font-size: 14px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.apartment-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--tg-theme-link-color, var(--primary-blue));
+  margin-bottom: 16px;
+}
+
+.btn-edit {
+  width: 100%;
+  background: var(--tg-theme-button-color, var(--primary-blue));
+  color: var(--tg-theme-button-text-color, #ffffff);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn-save {
+  flex: 1;
+}
+
+.admin-bookings {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-card {
+  background: var(--tg-theme-bg-color, #ffffff);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.booking-info {
+  margin-bottom: 12px;
+}
+
+.booking-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.booking-info p {
+  font-size: 14px;
+  color: var(--tg-theme-text-color, #000000);
+  margin-bottom: 8px;
+}
+
+.status-select {
+  margin-left: 8px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--tg-theme-bg-color, #ffffff);
+  color: var(--tg-theme-text-color, #000000);
+  font-size: 14px;
+}
+
+.btn-delete {
+  width: 100%;
+  background: #ff5252;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #f44336;
+}
+
+.no-bookings {
+  text-align: center;
+  color: var(--tg-theme-hint-color, #999999);
+  padding: 40px 20px;
+}
+

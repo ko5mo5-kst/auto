@@ -1,0 +1,261 @@
+.booking-calendar {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-bottom: 100px;
+}
+
+.booking-header {
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.btn-back {
+  background: transparent;
+  color: var(--tg-theme-link-color, var(--primary-blue));
+  border: none;
+  padding: 8px 0;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.booking-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.booking-info-card {
+  background: var(--light-blue);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.price-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-label {
+  color: var(--tg-theme-hint-color, #666666);
+  font-size: 14px;
+}
+
+.price-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--tg-theme-link-color, var(--primary-blue));
+}
+
+.calendar-container {
+  margin-bottom: 24px;
+}
+
+.calendar-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tg-theme-text-color, #000000);
+  margin-bottom: 16px;
+}
+
+.booking-calendar-component {
+  width: 100%;
+  border: none;
+  background: var(--tg-theme-bg-color, #ffffff);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.booking-calendar-component .react-calendar__tile {
+  border-radius: 8px;
+  margin: 2px;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.booking-calendar-component .react-calendar__tile:disabled {
+  background-color: #f5f5f5;
+  color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.booking-calendar-component .react-calendar__tile--active {
+  background: var(--tg-theme-button-color, var(--primary-blue)) !important;
+  color: var(--tg-theme-button-text-color, #ffffff) !important;
+}
+
+.booking-calendar-component .react-calendar__tile--range {
+  background: var(--light-blue) !important;
+  color: var(--tg-theme-link-color, var(--primary-blue)) !important;
+}
+
+.booking-calendar-component .react-calendar__tile--rangeStart,
+.booking-calendar-component .react-calendar__tile--rangeEnd {
+  background: var(--tg-theme-button-color, var(--primary-blue)) !important;
+  color: var(--tg-theme-button-text-color, #ffffff) !important;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.selected-dates {
+  background: var(--tg-theme-bg-color, #ffffff);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.date-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.date-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.date-label {
+  color: var(--tg-theme-hint-color, #666666);
+  font-size: 14px;
+}
+
+.date-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.nights-info {
+  text-align: center;
+  padding: 12px;
+  background: var(--light-blue);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.btn-reset {
+  width: 100%;
+  background: transparent;
+  color: var(--tg-theme-link-color, var(--primary-blue));
+  border: 1px solid var(--tg-theme-link-color, var(--primary-blue));
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.guest-info {
+  margin-bottom: 24px;
+}
+
+.guest-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.guest-info .input {
+  margin-bottom: 12px;
+}
+
+.booking-summary {
+  background: var(--tg-theme-bg-color, #ffffff);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-row {
+  margin-bottom: 12px;
+  color: var(--tg-theme-hint-color, #666666);
+  font-size: 14px;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.total-price {
+  color: var(--tg-theme-link-color, var(--primary-blue));
+  font-size: 20px;
+}
+
+.booking-actions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: var(--tg-theme-bg-color, #ffffff);
+  border-top: 1px solid var(--border-color);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-booking {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-booking:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.confirmation-screen {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.confirmation-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #4caf50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  margin: 0 auto 24px;
+}
+
+.confirmation-screen h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--tg-theme-text-color, #000000);
+}
+
+.confirmation-screen p {
+  color: var(--tg-theme-hint-color, #666666);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
